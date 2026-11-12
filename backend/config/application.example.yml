@@ -1,0 +1,21 @@
+# Copy this file to config/application.yml (same folder) and choose your own passwords.
+# config/application.yml is git-ignored, so the passwords never go into the repo.
+# Spring Boot reads it automatically when the app is started from the backend folder.
+app:
+  demo-users:
+    - username: agent1
+      display-name: Sam Lee
+      role: AGENT
+      password: choose-a-password
+    - username: agent2
+      display-name: Priya Shah
+      role: AGENT
+      password: choose-a-password
+    - username: claims1
+      display-name: Alex Morgan
+      role: CLAIMS_TEAM
+      password: choose-a-password
+    - username: reader1
+      display-name: Jordan Reed
+      role: REPORT_READER
+      password: choose-a-password

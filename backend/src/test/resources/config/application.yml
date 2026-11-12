@@ -1,0 +1,19 @@
+# Test-only demo users (the real ones come from config/application.yml, which is not in the repo).
+app:
+  demo-users:
+    - username: agent1
+      display-name: Sam Lee
+      role: AGENT
+      password: test-agent1
+    - username: agent2
+      display-name: Priya Shah
+      role: AGENT
+      password: test-agent2
+    - username: claims1
+      display-name: Alex Morgan
+      role: CLAIMS_TEAM
+      password: test-claims1
+    - username: reader1
+      display-name: Jordan Reed
+      role: REPORT_READER
+      password: test-reader1
